@@ -13,3 +13,8 @@ This project aims to provide a complete set of Racket FFI bindings for the ZeroM
 - Keep non-`cstruct`s out of `zmq/unsafe`
 - Remove `ZMQ_` prefix from constants
 - Keep `zmq_` prefix for function names
+
+# Racket conventions (internal)
+
+- Use macros to make code easier to read
+- Do not use macros to make code easier to write
