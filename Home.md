@@ -7,7 +7,7 @@ This project aims to provide a complete set of Racket FFI bindings for the ZeroM
 - Keep the `zmq/unsafe` module faithful to the C library's interface
 - Expose idiomatic Racket in the `zmq` module
 
-# C FFI conventions
+# FFI conventions
 
 - Use `_box ...` instead of `_ptr io ...` for two-way arguments of primitive types.
 - Keep non-`cstruct`s out of `zmq/unsafe`
