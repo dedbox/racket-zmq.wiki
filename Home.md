@@ -10,7 +10,7 @@ This project aims to provide a complete set of Racket FFI bindings for the ZeroM
 # FFI conventions
 
 - Use `_box ...` instead of `_ptr io ...` for two-way arguments exposed to the caller
-- Keep non-`cstruct`s out of `zmq/unsafe`
+- Keep Racket `struct`s out of `zmq/unsafe`
 - Remove `ZMQ_` prefix from constants
 - Keep `zmq_` prefix for function names
 
