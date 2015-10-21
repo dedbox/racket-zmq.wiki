@@ -1,4 +1,4 @@
-Welcome to the racket-zeromq wiki!
+Welcome to the racket-zmq wiki!
 
 This project aims to provide a complete set of Racket bindings for the ZeroMQ library.
 
